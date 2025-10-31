@@ -1,0 +1,26 @@
+# Blender Generated Files
+##########################
+*.blend1
+*.blend2
+*.blendX # Numeri di backup generici
+*.autosave.blend
+*.crash.txt
+*.factory-startup.blend
+
+# Cache e dati temporanei Python
+################################
+__pycache__/
+*.pyc
+
+# IDEs e Tool di Sviluppo (Comuni)
+################################
+.vscode/
+.idea/
+*.sublime-workspace
+*.log
+!README.md # Assicurati di non ignorare il README
+
+# File di sistema e configurazione locale
+##########################################
+.DS_Store
+Thumbs.db
